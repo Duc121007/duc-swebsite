@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản lý thông tin người nước ngoài tại Nhật</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="topbar">
+                <div class="lang-switcher" role="group" aria-label="Language selector">
+                    <button type="button" class="lang-btn active" data-lang="vi">Tiếng Việt</button>
+                    <button type="button" class="lang-btn" data-lang="en">English</button>
+                    <button type="button" class="lang-btn" data-lang="ja">日本語</button>
+                </div>
+            </div>
+            <p class="eyebrow" id="eyebrow">Hệ thống hỗ trợ quản lý hồ sơ</p>
+            <h1 id="pageTitle">Quản lý thông tin người nước ngoài tại Nhật</h1>
+            <p class="subtitle" id="subtitle">Theo dõi thông tin cá nhân, giấy tờ và các việc cần làm một cách tiện lợi.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="card summary-card">
+            <h2 id="summaryTitle">Tóm tắt hồ sơ</h2>
+            <div id="summaryContent" class="summary-content">
+                <p id="summaryEmpty">Chưa có thông tin nào được lưu.</p>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2 id="profileTitle">Thông tin cá nhân</h2>
+            <form id="profileForm">
+                <div class="grid">
+                    <div class="field">
+                        <label for="name" id="labelName">Họ và tên</label>
+                        <input id="name" type="text" placeholder="Nguyễn Văn A">
+                    </div>
+                    <div class="field">
+                        <label for="nation" id="labelNation">Quốc tịch</label>
+                        <input id="nation" type="text" placeholder="Việt Nam">
+                    </div>
+                    <div class="field">
+                        <label for="passport" id="labelPassport">Số hộ chiếu / passport</label>
+                        <input id="passport" type="text" placeholder="VN123456">
+                    </div>
+                    <div class="field">
+                        <label for="visa" id="labelVisa">Loại visa</label>
+                        <input id="visa" type="text" placeholder="Work visa / Student visa">
+                    </div>
+                    <div class="field">
+                        <label for="phone" id="labelPhone">Điện thoại</label>
+                        <input id="phone" type="text" placeholder="+81 90 1234 5678">
+                    </div>
+                    <div class="field">
+                        <label for="email" id="labelEmail">Email</label>
+                        <input id="email" type="email" placeholder="example@mail.com">
+                    </div>
+                </div>
+                <div class="field">
+                    <label for="addr" id="labelAddr">Địa chỉ cư trú tại Nhật</label>
+                    <input id="addr" type="text" placeholder="Tokyo, Japan">
+                </div>
+                <div class="field">
+                    <label for="emergency" id="labelEmergency">Liên hệ khẩn cấp</label>
+                    <input id="emergency" type="text" placeholder="Tên + số điện thoại">
+                </div>
+                <div class="field">
+                    <label for="note" id="labelNote">Ghi chú</label>
+                    <textarea id="note" rows="4" placeholder="Ghi chú về lịch trình, giấy tờ, hoặc các yêu cầu quan trọng..."></textarea>
+                </div>
+                <div class="actions">
+                    <button type="button" id="saveBtn" onclick="saveProfile()">Lưu hồ sơ</button>
+                    <button type="button" class="secondary" id="clearBtn" onclick="clearProfile()">Xóa thông tin</button>
+                </div>
+                <p id="message" class="message" aria-live="polite"></p>
+            </form>
+        </section>
+
+        <section class="card">
+            <h2 id="todoTitle">Việc cần làm</h2>
+            <div class="todo-input-row">
+                <input id="todoInput" type="text" placeholder="Ví dụ: Nộp giấy tờ tại văn phòng">
+                <button type="button" id="addTodoBtn" onclick="addTodo()">Thêm</button>
+            </div>
+            <ul id="todoList" class="todo-list"></ul>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p id="footerText">Thiết kế đơn giản để hỗ trợ quản lý hồ sơ người nước ngoài tại Nhật hiệu quả.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
